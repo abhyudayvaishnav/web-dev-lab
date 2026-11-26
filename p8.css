@@ -1,0 +1,17 @@
+/* Sticky Navbar */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+/* Card Anchor and Absolute Badge */
+.project-card {
+    position: relative;
+}
+
+.card-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+}

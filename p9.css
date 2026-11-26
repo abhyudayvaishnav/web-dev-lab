@@ -1,0 +1,13 @@
+/* Flexbox Navbar */
+nav ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Flexbox Grid (Alternative to CSS Grid) */
+.flex-card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}

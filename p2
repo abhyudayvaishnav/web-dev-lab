@@ -1,0 +1,11 @@
+git init
+echo "<!DOCTYPE html>
+<html>
+<head>
+<title>Portfolio</title>
+</head>
+<body>
+</body>
+</html>" > index.html
+git add index.html
+git commit -m "Initial commit for portfolio"

@@ -1,0 +1,6 @@
+git checkout -b feature-bio
+echo "<h1>About Me</h1>" >> index.html
+git add index.html
+git commit -m "Added bio heading"
+git checkout main
+git merge feature-bio
